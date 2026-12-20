@@ -265,7 +265,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost | `chatgpt-docs` | 2026-12-16 | `strategist/r15/c6/lesson`, `strategist/r7/c4/lesson`, `strategist/r7/c6/lesson`, `strategist/r8/c5/lesson` |
 | https://learn.chatgpt.com/docs/enterprise/workspace-analytics | `chatgpt-docs` | 2026-12-16 | `strategist/r7/c5/lesson`, `strategist/r7/c6/lesson` |
 | https://claude.com/docs/connectors/building/authentication | `claude-connectors-docs` | 2026-12-16 | `creator/r5/c5/lesson` |
-| https://code.claude.com/docs/en/agent-sdk/permissions | `claude-code-docs` | 2026-12-16 | `builder/r4/c6/lesson`, `strategist/r4/c2/lesson` |
 | https://code.claude.com/docs/en/agent-teams | `claude-code-docs` | 2026-12-16 | `builder/r7/c3/lesson`, `builder/r7/c4/lesson`, `builder/r7/c5/lesson`, `strategist/r7/c1/lesson` |
 | https://code.claude.com/docs/en/analytics | `claude-code-docs` | 2026-12-16 | `strategist/r6/c3/lesson`, `strategist/r6/c6/lesson`, `strategist/r7/c3/lesson`, `strategist/r7/c5/lesson`, `strategist/r7/c6/lesson` |
 | https://code.claude.com/docs/en/desktop-scheduled-tasks | `claude-code-docs` | 2026-12-16 | `strategist/r4/c4/lesson` |
@@ -365,7 +364,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://code.claude.com/docs/en/code-review | `claude-code-docs` | 2026-12-19 | `builder/r14/c5/lesson` |
 | https://code.claude.com/docs/en/costs | `claude-code-docs` | 2026-12-19 | `builder/r7/c6/lesson` |
 | https://code.claude.com/docs/en/mcp | `claude-code-docs` | 2026-12-19 | `builder/r5/c1/lesson`, `builder/r5/c3/lesson`, `builder/r5/c4/lesson`, `builder/r5/c5/lesson`, `builder/r5/c6/lesson`, `creator/r13/c4/lesson`, `creator/r5/c4/lesson`, `strategist/r5/c2/lesson`, `strategist/r5/c4/lesson`, `strategist/r5/c6/lesson` |
-| https://code.claude.com/docs/en/permission-modes | `claude-code-docs` | 2026-12-19 | `strategist/r4/c2/lesson` |
 | https://code.claude.com/docs/en/permissions | `claude-code-docs` | 2026-12-19 | `builder/r4/c6/lesson`, `creator/r13/c6/lesson`, `strategist/r4/c5/lesson` |
 | https://code.claude.com/docs/en/plugins/security | `claude-code-docs` | 2026-12-19 | `builder/r14/c3/lesson` |
 | https://code.claude.com/docs/llms.txt | `claude-code-docs` | 2026-12-19 | — |
@@ -419,7 +417,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://elevenlabs.io/docs/overview/capabilities/speech-to-text | `elevenlabs-docs` | 2026-12-19 | `creator/r12/c5/lesson` |
 | https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices | `elevenlabs-docs` | 2026-12-19 | `creator/r12/c1/lesson` |
 | https://geminicli.com/docs/cli/trusted-folders | `geminicli-docs` | 2026-12-19 | `builder/r14/c4/lesson` |
-| https://geminicli.com/llms.txt | `geminicli-docs` | 2026-12-19 | — |
 | https://github.com/openai/openai-agents-python/releases.atom | `openai-agents-python` | 2026-12-19 | — |
 | https://learn.chatgpt.com/docs/browser | `chatgpt-docs` | 2026-12-19 | `builder/r0/c10/lesson`, `creator/r0/c10/lesson`, `strategist/r0/c10/lesson`, `strategist/r15/c4/lesson` |
 | https://learn.chatgpt.com/docs/codex-sdk | `chatgpt-docs` | 2026-12-19 | `builder/r14/c4/lesson` |
@@ -442,8 +439,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use | `claude-docs` | 2026-12-19 | `builder/r2/c5/lesson`, `builder/r2/c6/lesson` |
 | https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool | `claude-docs` | 2026-12-19 | `strategist/r3/c5/lesson`, `strategist/r3/c6/lesson` |
 | https://platform.claude.com/docs/en/api/errors | `claude-docs` | 2026-12-19 | `builder/r8/c1/lesson`, `builder/r8/c3/lesson`, `builder/r8/c5/lesson`, `creator/r2/c5/lesson`, `creator/r8/c4/lesson` |
-| https://platform.claude.com/docs/en/api/messages | `claude-docs` | 2026-12-19 | `math/f5/lesson` |
-| https://platform.claude.com/docs/en/api/messages/create | `claude-docs` | 2026-12-19 | `strategist/r8/c4/lesson` |
 | https://platform.claude.com/docs/en/api/rate-limits | `claude-docs` | 2026-12-19 | `builder/r0/c5/lesson`, `builder/r0/c6/lesson`, `builder/r8/c1/lesson`, `builder/r8/c2/lesson`, `builder/r8/c6/lesson`, `creator/r8/c4/lesson`, `strategist/r8/c5/lesson` |
 | https://platform.claude.com/docs/en/api/service-tiers | `claude-docs` | 2026-12-19 | `builder/r8/c5/lesson`, `builder/r8/c6/lesson` |
 | https://platform.claude.com/docs/en/build-with-claude/batch-processing | `claude-docs` | 2026-12-19 | `builder/r8/c2/lesson`, `creator/r0/c5/lesson`, `creator/r7/c4/lesson`, `creator/r7/c6/lesson`, `strategist/r2/c2/lesson`, `strategist/r5/c5/lesson` |
@@ -473,22 +468,27 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://platform.claude.com/docs/en/managed-agents/permission-policies | `claude-docs` | 2026-12-19 | `creator/r4/c5/lesson` |
 | https://platform.claude.com/docs/en/models/overview | `claude-docs` | 2026-12-19 | `builder/r0/c4/lesson`, `builder/r0/c5/lesson`, `creator/r0/c1/lesson`, `creator/r0/c3/lesson`, `strategist/r0/c2/lesson`, `strategist/r0/c5/lesson`, `strategist/r3/c1/lesson`, `strategist/r3/c5/lesson` |
 | https://platform.claude.com/docs/en/release-notes/overview | `claude-release-notes` | 2026-12-19 | — |
-| https://platform.claude.com/docs/llms.txt | `claude-docs` | 2026-12-19 | — |
-| https://research.google/pubs | `google-research-pubs` | 2026-12-19 | — |
 | https://support.claude.com/en/articles/10166901-use-google-workspace-connectors | `claude-support` | 2026-12-19 | `strategist/r15/c3/lesson` |
 | https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities | `claude-support` | 2026-12-19 | `strategist/r15/c3/lesson` |
 | https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work | `claude-support` | 2026-12-19 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson`, `strategist/r15/c6/lesson` |
-| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2026-12-19 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
 | https://support.claude.com/en/articles/12053672-what-happens-to-a-user-s-data-when-they-are-removed-from-a-team-or-enterprise-organization | `claude-support` | 2026-12-19 | `strategist/r15/c5/lesson` |
-| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2026-12-19 | `strategist/r15/c6/lesson` |
 | https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely | `claude-support` | 2026-12-19 | `builder/r0/c10/lesson`, `builder/r0/c9/lesson`, `creator/r0/c10/lesson`, `creator/r0/c9/lesson`, `strategist/r0/c10/lesson`, `strategist/r0/c9/lesson` |
-| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2026-12-19 | `strategist/r15/c4/lesson` |
 | https://support.claude.com/en/articles/13364135-use-claude-cowork-safely | `claude-support` | 2026-12-19 | `strategist/r15/c4/lesson` |
 | https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans | `claude-support` | 2026-12-19 | `strategist/r15/c4/lesson` |
 | https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude | `claude-support` | 2026-12-19 | `strategist/r15/c1/lesson` |
-| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2026-12-19 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
 | https://support.claude.com/en/articles/9517075-what-are-projects | `claude-support` | 2026-12-19 | `strategist/r15/c1/lesson`, `strategist/r15/c2/lesson` |
-| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2026-12-19 | `strategist/r15/c2/lesson` |
 | https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing | `claude-support` | 2026-12-19 | `strategist/r15/c5/lesson` |
 | https://support.claude.com/llms.txt | `claude-support` | 2026-12-19 | — |
 | https://support.google.com/gemini/answer/13594961 | `gemini-apps-help` | 2026-12-19 | `builder/r0/c10/lesson`, `creator/r0/c10/lesson`, `strategist/r0/c10/lesson` |
+| https://code.claude.com/docs/en/agent-sdk/permissions | `claude-code-docs` | 2026-12-20 | `builder/r4/c6/lesson`, `strategist/r4/c2/lesson` |
+| https://code.claude.com/docs/en/permission-modes | `claude-code-docs` | 2026-12-20 | `strategist/r4/c2/lesson` |
+| https://geminicli.com/llms.txt | `geminicli-docs` | 2026-12-20 | — |
+| https://platform.claude.com/docs/en/api/messages | `claude-docs` | 2026-12-20 | `math/f5/lesson` |
+| https://platform.claude.com/docs/en/api/messages/create | `claude-docs` | 2026-12-20 | `strategist/r8/c4/lesson` |
+| https://platform.claude.com/docs/llms.txt | `claude-docs` | 2026-12-20 | — |
+| https://research.google/pubs | `google-research-pubs` | 2026-12-20 | — |
+| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2026-12-20 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2026-12-20 | `strategist/r15/c6/lesson` |
+| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2026-12-20 | `strategist/r15/c4/lesson` |
+| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2026-12-20 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2026-12-20 | `strategist/r15/c2/lesson` |
