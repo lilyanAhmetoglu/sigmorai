@@ -170,7 +170,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://docs.ideogram.ai/prompting/json-prompting | `ideogram-docs` | 2026-12-11 | `creator/r11/c2/lesson`, `creator/r11/c3/lesson` |
 | https://docs.ideogram.ai/prompting/prompting | `ideogram-docs` | 2026-12-11 | `creator/r11/c1/lesson`, `creator/r11/c2/lesson` |
 | https://docs.ideogram.ai/prompting/text-in-images | `ideogram-docs` | 2026-12-11 | `creator/r11/c3/lesson` |
-| https://elevenlabs.io/use-policy | `elevenlabs-use-policy` | 2026-12-11 | `creator/r12/c3/lesson` |
 | https://modelcontextprotocol.io/docs | `mcp-docs` | 2026-12-11 | — |
 | https://modelcontextprotocol.io/docs/getting-started/intro | `mcp-docs` | 2026-12-11 | `creator/r5/c1/lesson`, `creator/r5/c6/lesson` |
 | https://modelcontextprotocol.io/docs/learn/architecture | `mcp-docs` | 2026-12-11 | `creator/r5/c1/lesson` |
@@ -215,7 +214,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://ai.google.dev/gemini-api/docs/speech-generation | `gemini-docs` | 2026-12-16 | `creator/r0/c1/lesson`, `creator/r12/c1/lesson`, `creator/r12/c2/lesson`, `creator/r12/c3/lesson`, `creator/r12/c6/lesson`, `creator/r2/c4/lesson` |
 | https://ai.google.dev/gemini-api/docs/voice-design | `gemini-docs` | 2026-12-16 | `creator/r12/c3/lesson` |
 | https://developers.openai.com/api/docs/concepts | `openai-docs` | 2026-12-16 | `builder/r0/c1/lesson`, `strategist/r0/c1/lesson`, `strategist/r0/c4/lesson` |
-| https://developers.openai.com/api/docs/guides/evaluation-best-practices | `openai-docs` | 2026-12-16 | `builder/r6/c1/lesson`, `builder/r6/c2/lesson`, `builder/r6/c3/lesson`, `builder/r6/c5/lesson`, `builder/r6/c6/lesson`, `creator/r6/c1/lesson`, `creator/r6/c2/lesson`, `creator/r6/c3/lesson`, `creator/r6/c4/lesson`, `creator/r6/c6/lesson`, `math/f3/lesson`, `strategist/r1/c4/lesson`, `strategist/r2/c1/lesson`, `strategist/r2/c6/lesson`, `strategist/r6/c1/lesson`, `strategist/r6/c2/lesson`, `strategist/r6/c3/lesson`, `strategist/r6/c5/lesson`, `strategist/r6/c6/lesson` |
 | https://developers.openai.com/api/reference/llms.txt | `openai-api-reference` | 2026-12-16 | — |
 | https://elevenlabs.io/docs/eleven-creative/products/subtitles | `elevenlabs-docs` | 2026-12-16 | `creator/r12/c5/lesson` |
 | https://elevenlabs.io/docs/overview/capabilities/music/best-practices | `elevenlabs-docs` | 2026-12-16 | `creator/r12/c4/lesson` |
@@ -238,7 +236,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://code.claude.com/docs/en/checkpointing | `claude-code-docs` | 2026-12-17 | `builder/r14/c6/lesson` |
 | https://developer.ideogram.ai/api-reference/images/generate/ideogram-4-5 | `ideogram-api-docs` | 2026-12-17 | `creator/r11/c4/lesson` |
 | https://developers.openai.com/api/docs/guides/agents-api/multi-agent | `openai-docs` | 2026-12-17 | `strategist/r7/c1/lesson` |
-| https://developers.openai.com/api/docs/guides/fine-tuning-best-practices | `openai-docs` | 2026-12-17 | `math/f6/lesson` |
 | https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | `ec-digital-strategy` | 2026-12-17 | `creator/r8/c3/lesson`, `strategist/r16/c1/lesson` |
 | https://elevenlabs.io/docs/eleven-creative/voices/voice-design | `elevenlabs-docs` | 2026-12-17 | `creator/r12/c3/lesson` |
 | https://elevenlabs.io/docs/overview/capabilities/voices | `elevenlabs-docs` | 2026-12-17 | `creator/r12/c1/lesson`, `creator/r12/c3/lesson` |
@@ -294,7 +291,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://developers.openai.com/api/docs/guides/images-vision | `openai-docs` | 2026-12-19 | `builder/r0/c4/lesson`, `creator/r0/c2/lesson`, `creator/r0/c3/lesson`, `creator/r1/c3/lesson`, `creator/r1/c6/lesson`, `creator/r13/c5/lesson`, `creator/r9/c1/lesson`, `strategist/r1/c5/lesson` |
 | https://developers.openai.com/api/docs/guides/moderation | `openai-docs` | 2026-12-19 | `builder/r6/c4/lesson`, `creator/r6/c5/lesson` |
 | https://developers.openai.com/api/docs/guides/priority-processing | `openai-docs` | 2026-12-19 | `builder/r8/c5/lesson` |
-| https://developers.openai.com/api/docs/guides/reasoning-best-practices | `openai-docs` | 2026-12-19 | `builder/r1/c1/lesson`, `builder/r1/c2/lesson`, `builder/r1/c3/lesson`, `builder/r1/c4/lesson` |
 | https://developers.openai.com/api/docs/guides/speech-to-text | `openai-docs` | 2026-12-19 | `creator/r12/c5/lesson`, `creator/r12/c6/lesson`, `creator/r3/c4/lesson`, `strategist/r1/c5/lesson` |
 | https://developers.openai.com/api/docs/guides/streaming-responses | `openai-docs` | 2026-12-19 | `builder/r0/c5/lesson` |
 | https://developers.openai.com/api/docs/guides/supervised-fine-tuning | `openai-docs` | 2026-12-19 | `math/f7/lesson` |
@@ -321,9 +317,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://code.claude.com/docs/en/agent-sdk/subagents | `claude-code-docs` | 2026-12-21 | `builder/r4/c4/lesson`, `builder/r7/c2/lesson`, `builder/r7/c3/lesson`, `builder/r7/c4/lesson`, `builder/r7/c6/lesson` |
 | https://code.claude.com/docs/en/plugins/create | `claude-code-docs` | 2026-12-21 | `builder/r14/c3/lesson` |
 | https://code.claude.com/docs/en/skills | `claude-code-docs` | 2026-12-21 | `builder/r14/c1/lesson` |
-| https://developers.openai.com/api/docs/guides/function-calling | `openai-docs` | 2026-12-21 | `builder/r2/c1/lesson`, `builder/r2/c2/lesson`, `builder/r2/c3/lesson`, `builder/r2/c4/lesson`, `builder/r2/c5/lesson`, `creator/r2/c2/lesson`, `creator/r2/c6/lesson`, `strategist/r5/c1/lesson`, `strategist/r5/c5/lesson` |
-| https://developers.openai.com/api/docs/guides/reasoning | `openai-docs` | 2026-12-21 | `builder/r0/c2/lesson`, `builder/r0/c5/lesson`, `builder/r0/c6/lesson`, `builder/r1/c4/lesson`, `strategist/r0/c4/lesson` |
-| https://developers.openai.com/api/docs/guides/structured-outputs | `openai-docs` | 2026-12-21 | `builder/r1/c5/lesson`, `strategist/r1/c3/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/mcp.md | `openai-agents-python` | 2026-12-21 | `builder/r5/c1/lesson`, `builder/r5/c2/lesson`, `builder/r5/c3/lesson`, `builder/r5/c4/lesson`, `builder/r5/c5/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/usage.md | `openai-agents-python` | 2026-12-21 | `builder/r7/c6/lesson` |
 | https://learn.chatgpt.com/docs/enterprise/admin-setup | `chatgpt-docs` | 2026-12-21 | `strategist/r7/c3/lesson`, `strategist/r7/c4/lesson`, `strategist/r8/c5/lesson` |
@@ -477,7 +470,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://developers.openai.com/cookbook/llms.txt | `openai-cookbook` | 2026-12-24 | — |
 | https://docs.ideogram.ai | `ideogram-docs` | 2026-12-24 | — |
 | https://docs.ideogram.ai/create/image-settings | `ideogram-docs` | 2026-12-24 | `creator/r11/c1/lesson`, `creator/r11/c2/lesson`, `creator/r11/c4/lesson`, `creator/r11/c5/lesson` |
-| https://geminicli.com/llms.txt | `geminicli-docs` | 2026-12-24 | — |
 | https://github.com/openai/openai-agents-python/blob/main/docs/agents.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c2/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/guardrails.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c2/lesson`, `builder/r6/c4/lesson`, `builder/r7/c2/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/handoffs.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c4/lesson`, `builder/r7/c2/lesson`, `creator/r7/c2/lesson`, `creator/r7/c3/lesson` |
@@ -488,9 +480,17 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://platform.claude.com/docs/en/api/messages | `claude-docs` | 2026-12-24 | `math/f5/lesson` |
 | https://platform.claude.com/docs/en/api/messages/create | `claude-docs` | 2026-12-24 | `strategist/r8/c4/lesson` |
 | https://platform.claude.com/docs/llms.txt | `claude-docs` | 2026-12-24 | — |
-| https://research.google/pubs | `google-research-pubs` | 2026-12-24 | — |
-| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2026-12-24 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
-| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2026-12-24 | `strategist/r15/c6/lesson` |
-| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2026-12-24 | `strategist/r15/c4/lesson` |
-| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2026-12-24 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
-| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2026-12-24 | `strategist/r15/c2/lesson` |
+| https://developers.openai.com/api/docs/guides/evaluation-best-practices | `openai-docs` | 2026-12-25 | `builder/r6/c1/lesson`, `builder/r6/c2/lesson`, `builder/r6/c3/lesson`, `builder/r6/c5/lesson`, `builder/r6/c6/lesson`, `creator/r6/c1/lesson`, `creator/r6/c2/lesson`, `creator/r6/c3/lesson`, `creator/r6/c4/lesson`, `creator/r6/c6/lesson`, `math/f3/lesson`, `strategist/r1/c4/lesson`, `strategist/r2/c1/lesson`, `strategist/r2/c6/lesson`, `strategist/r6/c1/lesson`, `strategist/r6/c2/lesson`, `strategist/r6/c3/lesson`, `strategist/r6/c5/lesson`, `strategist/r6/c6/lesson` |
+| https://developers.openai.com/api/docs/guides/fine-tuning-best-practices | `openai-docs` | 2026-12-25 | `math/f6/lesson` |
+| https://developers.openai.com/api/docs/guides/function-calling | `openai-docs` | 2026-12-25 | `builder/r2/c1/lesson`, `builder/r2/c2/lesson`, `builder/r2/c3/lesson`, `builder/r2/c4/lesson`, `builder/r2/c5/lesson`, `creator/r2/c2/lesson`, `creator/r2/c6/lesson`, `strategist/r5/c1/lesson`, `strategist/r5/c5/lesson` |
+| https://developers.openai.com/api/docs/guides/reasoning | `openai-docs` | 2026-12-25 | `builder/r0/c2/lesson`, `builder/r0/c5/lesson`, `builder/r0/c6/lesson`, `builder/r1/c4/lesson`, `strategist/r0/c4/lesson` |
+| https://developers.openai.com/api/docs/guides/reasoning-best-practices | `openai-docs` | 2026-12-25 | `builder/r1/c1/lesson`, `builder/r1/c2/lesson`, `builder/r1/c3/lesson`, `builder/r1/c4/lesson` |
+| https://developers.openai.com/api/docs/guides/structured-outputs | `openai-docs` | 2026-12-25 | `builder/r1/c5/lesson`, `strategist/r1/c3/lesson` |
+| https://elevenlabs.io/use-policy | `elevenlabs-use-policy` | 2026-12-25 | `creator/r12/c3/lesson` |
+| https://geminicli.com/llms.txt | `geminicli-docs` | 2026-12-25 | — |
+| https://research.google/pubs | `google-research-pubs` | 2026-12-25 | — |
+| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2026-12-25 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2026-12-25 | `strategist/r15/c6/lesson` |
+| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2026-12-25 | `strategist/r15/c4/lesson` |
+| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2026-12-25 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2026-12-25 | `strategist/r15/c2/lesson` |
