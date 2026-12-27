@@ -1,5 +1,5 @@
 <!-- Written by the docs-watch workflow. Edits here are overwritten on the next run. -->
-Official pages changed since they were last handled: **490**.
+Official pages changed since they were last handled: **493**.
 
 The knowledge-sync routine reads this list, checks each citing lesson against the live page, and opens `new-level` PRs into `canary`. **Close this issue once every row is handled**; the next run then starts a fresh list.
 
@@ -461,11 +461,8 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://docs.ideogram.ai | `ideogram-docs` | 2026-12-24 | — |
 | https://docs.ideogram.ai/create/image-settings | `ideogram-docs` | 2026-12-24 | `creator/r11/c1/lesson`, `creator/r11/c2/lesson`, `creator/r11/c4/lesson`, `creator/r11/c5/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/agents.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c2/lesson` |
-| https://github.com/openai/openai-agents-python/blob/main/docs/guardrails.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c2/lesson`, `builder/r6/c4/lesson`, `builder/r7/c2/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/handoffs.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c4/lesson`, `builder/r7/c2/lesson`, `creator/r7/c2/lesson`, `creator/r7/c3/lesson` |
-| https://github.com/openai/openai-agents-python/blob/main/docs/human_in_the_loop.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c6/lesson`, `creator/r4/c5/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/running_agents.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c1/lesson`, `builder/r4/c2/lesson`, `builder/r7/c4/lesson`, `builder/r7/c6/lesson`, `creator/r4/c1/lesson`, `creator/r4/c4/lesson`, `creator/r7/c6/lesson` |
-| https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md | `openai-agents-python` | 2026-12-24 | `builder/r4/c5/lesson`, `creator/r7/c5/lesson` |
 | https://github.com/openai/openai-agents-python/releases.atom | `openai-agents-python` | 2026-12-24 | — |
 | https://platform.claude.com/docs/en/api/messages | `claude-docs` | 2026-12-24 | `math/f5/lesson` |
 | https://platform.claude.com/docs/en/api/messages/create | `claude-docs` | 2026-12-24 | `strategist/r8/c4/lesson` |
@@ -485,13 +482,19 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide | `openai-cookbook` | 2026-12-26 | `strategist/r2/c1/lesson` |
 | https://developers.openai.com/cookbook/examples/gpt-5/prompt_personalities | `openai-cookbook` | 2026-12-26 | `strategist/r16/c4/lesson` |
 | https://developers.openai.com/cookbook/llms.txt | `openai-cookbook` | 2026-12-26 | — |
-| https://geminicli.com/llms.txt | `geminicli-docs` | 2026-12-26 | — |
 | https://github.com/modelcontextprotocol/servers/releases.atom | `mcp-servers` | 2026-12-26 | — |
 | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http | `mcp-spec` | 2026-12-26 | `builder/r5/c5/lesson` |
 | https://modelcontextprotocol.io/specification/2026-07-28/schema | `mcp-spec` | 2026-12-26 | `builder/r5/c2/lesson` |
-| https://research.google/pubs | `google-research-pubs` | 2026-12-26 | — |
-| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2026-12-26 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
-| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2026-12-26 | `strategist/r15/c6/lesson` |
-| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2026-12-26 | `strategist/r15/c4/lesson` |
-| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2026-12-26 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
-| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2026-12-26 | `strategist/r15/c2/lesson` |
+| https://designtokens.org/tr/2025.10/format | `designtokens-org` | 2026-12-27 | `creator/r13/c1/lesson`, `creator/r13/c6/lesson` |
+| https://designtokens.org/tr/2025.10/resolver | `designtokens-org` | 2026-12-27 | `creator/r13/c2/lesson` |
+| https://developers.openai.com/cookbook/articles/gpt-oss/fine-tune-transfomers | `openai-cookbook` | 2026-12-27 | `math/f6/lesson`, `math/f8/lesson` |
+| https://geminicli.com/llms.txt | `geminicli-docs` | 2026-12-27 | — |
+| https://github.com/openai/openai-agents-python/blob/main/docs/guardrails.md | `openai-agents-python` | 2026-12-27 | `builder/r4/c2/lesson`, `builder/r6/c4/lesson`, `builder/r7/c2/lesson` |
+| https://github.com/openai/openai-agents-python/blob/main/docs/human_in_the_loop.md | `openai-agents-python` | 2026-12-27 | `builder/r4/c6/lesson`, `creator/r4/c5/lesson` |
+| https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md | `openai-agents-python` | 2026-12-27 | `builder/r4/c5/lesson`, `creator/r7/c5/lesson` |
+| https://research.google/pubs | `google-research-pubs` | 2026-12-27 | — |
+| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2026-12-27 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2026-12-27 | `strategist/r15/c6/lesson` |
+| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2026-12-27 | `strategist/r15/c4/lesson` |
+| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2026-12-27 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2026-12-27 | `strategist/r15/c2/lesson` |
