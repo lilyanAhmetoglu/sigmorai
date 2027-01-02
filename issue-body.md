@@ -392,7 +392,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://code.claude.com/docs/en/managed-mcp | `claude-code-docs` | 2026-12-26 | `strategist/r5/c3/lesson`, `strategist/r5/c4/lesson` |
 | https://developers.openai.com/api/docs/changelog | `openai-changelog` | 2026-12-26 | — |
 | https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide | `openai-cookbook` | 2026-12-26 | `strategist/r2/c1/lesson` |
-| https://github.com/modelcontextprotocol/servers/releases.atom | `mcp-servers` | 2026-12-26 | — |
 | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http | `mcp-spec` | 2026-12-26 | `builder/r5/c5/lesson` |
 | https://modelcontextprotocol.io/specification/2026-07-28/schema | `mcp-spec` | 2026-12-26 | `builder/r5/c2/lesson` |
 | https://designtokens.org/tr/2025.10/format | `designtokens-org` | 2026-12-27 | `creator/r13/c1/lesson`, `creator/r13/c6/lesson` |
@@ -472,7 +471,6 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://developers.openai.com/api/docs/guides/tools-web-search | `openai-docs` | 2026-12-30 | `strategist/r3/c5/lesson`, `strategist/r3/c6/lesson` |
 | https://developers.openai.com/api/docs/guides/webhooks | `openai-docs` | 2026-12-30 | `creator/r2/c3/lesson` |
 | https://genai.owasp.org | `owasp-genai` | 2026-12-30 | — |
-| https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md | `openai-agents-python` | 2026-12-30 | `builder/r4/c5/lesson`, `creator/r7/c5/lesson` |
 | https://storybook.js.org/llms.txt | `storybook-docs` | 2026-12-30 | — |
 | https://ai.google.dev/gemini-api/docs/batch-api | `gemini-docs` | 2026-12-31 | `builder/r8/c2/lesson`, `creator/r0/c5/lesson`, `creator/r7/c4/lesson` |
 | https://ai.google.dev/gemini-api/docs/caching | `gemini-docs` | 2026-12-31 | `builder/r3/c4/lesson`, `creator/r3/c1/lesson` |
@@ -488,13 +486,15 @@ The knowledge-sync routine reads this list, checks each citing lesson against th
 | https://developers.openai.com/cookbook/examples/gpt-5/prompt_personalities | `openai-cookbook` | 2026-12-31 | `strategist/r16/c4/lesson` |
 | https://github.com/openai/openai-agents-python/blob/main/docs/tools.md | `openai-agents-python` | 2026-12-31 | `builder/r7/c3/lesson`, `builder/r7/c6/lesson`, `creator/r7/c3/lesson` |
 | https://developers.openai.com/api/docs/llms.txt | `openai-docs` | 2027-01-01 | — |
-| https://docs.bfl.ai/flux_2/flux2_klein_training | `bfl-docs` | 2027-01-01 | `creator/r11/c5/lesson`, `creator/r11/c6/lesson` |
-| https://docs.bfl.ai/flux_3/flux3_image_bounding_boxes | `bfl-docs` | 2027-01-01 | `creator/r11/c3/lesson` |
-| https://geminicli.com/llms.txt | `geminicli-docs` | 2027-01-01 | — |
-| https://research.google/pubs | `google-research-pubs` | 2027-01-01 | — |
-| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2027-01-01 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
-| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2027-01-01 | `strategist/r15/c6/lesson` |
-| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2027-01-01 | `strategist/r15/c4/lesson` |
-| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2027-01-01 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
-| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2027-01-01 | `strategist/r15/c2/lesson` |
 | https://support.claude.com/llms.txt | `claude-support` | 2027-01-01 | — |
+| https://docs.bfl.ai/flux_2/flux2_klein_training | `bfl-docs` | 2027-01-02 | `creator/r11/c5/lesson`, `creator/r11/c6/lesson` |
+| https://docs.bfl.ai/flux_3/flux3_image_bounding_boxes | `bfl-docs` | 2027-01-02 | `creator/r11/c3/lesson` |
+| https://geminicli.com/llms.txt | `geminicli-docs` | 2027-01-02 | — |
+| https://github.com/modelcontextprotocol/servers/releases.atom | `mcp-servers` | 2027-01-02 | — |
+| https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md | `openai-agents-python` | 2027-01-02 | `builder/r4/c5/lesson`, `creator/r7/c5/lesson` |
+| https://research.google/pubs | `google-research-pubs` | 2027-01-02 | — |
+| https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context | `claude-support` | 2027-01-02 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans | `claude-support` | 2027-01-02 | `strategist/r15/c6/lesson` |
+| https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork | `claude-support` | 2027-01-02 | `strategist/r15/c4/lesson` |
+| https://support.claude.com/en/articles/8114491-get-started-with-claude | `claude-support` | 2027-01-02 | `builder/r0/c7/lesson`, `creator/r0/c7/lesson`, `strategist/r0/c7/lesson` |
+| https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects | `claude-support` | 2027-01-02 | `strategist/r15/c2/lesson` |
